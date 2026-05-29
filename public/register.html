@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="register">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <nav class="nav nav--simple">
+      <a href="/login.html">Войти</a>
+      <a href="/index.html">Главная</a>
+    </nav>
+  </header>
+
+  <main class="auth-layout">
+    <section class="form-card reveal">
+      <p class="eyebrow">Новый пользователь</p>
+      <h1>Регистрация</h1>
+      <p class="muted">Заполните данные. При ошибке рядом с формой появится подсказка.</p>
+
+      <form data-register-form class="form">
+        <label>
+          <span>Логин</span>
+          <input name="login" placeholder="student26" required>
+          <small>Латинские буквы и цифры, минимум 6 символов</small>
+        </label>
+
+        <label>
+          <span>Пароль</span>
+          <input name="password" type="password" placeholder="Минимум 8 символов" required>
+          <small>Используйте надежный пароль</small>
+        </label>
+
+        <label>
+          <span>ФИО</span>
+          <input name="fullName" placeholder="Иванов Иван Иванович" required>
+        </label>
+
+        <label>
+          <span>Телефон</span>
+          <input name="phone" placeholder="+7(999)-999-99-99" required>
+        </label>
+
+        <label>
+          <span>E-mail</span>
+          <input name="email" type="email" placeholder="student@mail.ru" required>
+        </label>
+
+        <button class="button" type="submit">Зарегистрироваться</button>
+      </form>
+
+      <p class="muted center">Уже зарегистрированы? <a href="/login.html">Войти</a></p>
+    </section>
+  </main>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

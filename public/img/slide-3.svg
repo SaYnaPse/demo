@@ -1,0 +1,20 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="720" rx="42" fill="url(#g)"/>
+  <circle cx="760" cy="110" r="140" fill="white" fill-opacity="0.18"/>
+  <circle cx="120" cy="650" r="190" fill="white" fill-opacity="0.12"/>
+  <rect x="120" y="145" width="660" height="430" rx="34" fill="white" fill-opacity="0.92"/>
+  <rect x="170" y="205" width="250" height="32" rx="16" fill="#3157D5" fill-opacity="0.22"/>
+  <rect x="170" y="260" width="560" height="24" rx="12" fill="#182033" fill-opacity="0.12"/>
+  <rect x="170" y="305" width="520" height="24" rx="12" fill="#182033" fill-opacity="0.12"/>
+  <rect x="170" y="350" width="420" height="24" rx="12" fill="#182033" fill-opacity="0.12"/>
+  <rect x="170" y="430" width="210" height="72" rx="22" fill="#3157D5"/>
+  <rect x="405" y="430" width="210" height="72" rx="22" fill="#F6B73C"/>
+  <text x="170" y="120" font-family="Arial" font-size="34" font-weight="700" fill="white">Учусь.РФ</text>
+  <text x="170" y="478" font-family="Arial" font-size="26" font-weight="700" fill="white">Курс 3</text>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="900" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3157D5"/>
+      <stop offset="1" stop-color="#F6B73C"/>
+    </linearGradient>
+  </defs>
+</svg>

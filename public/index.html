@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="home">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <button class="burger" data-burger type="button">☰</button>
+    <nav class="nav" data-nav>
+      <a href="/index.html">Главная</a>
+      <a href="/apply.html" data-user-link>Оформить заявку</a>
+      <a href="/cabinet.html" data-user-link>Личный кабинет</a>
+      <a href="/login.html" data-guest-link>Вход</a>
+      <a href="/register.html" data-guest-link>Регистрация</a>
+      <a href="/admin-login.html" data-admin-guest-link>Администратор</a>
+      <a href="/admin.html" data-admin-link>Панель</a>
+      <button class="link-button" data-logout type="button">Выйти</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero__content reveal">
+        <p class="eyebrow">Онлайн-обучение без лишней сложности</p>
+        <h1>Запишитесь на курс через портал Учусь.РФ</h1>
+        <p class="hero__text">Система помогает пользователю выбрать курс, дату начала обучения, способ оплаты и отправить заявку на рассмотрение администратору.</p>
+        <div class="hero__actions">
+          <a class="button" href="/register.html">Создать аккаунт</a>
+          <a class="button button--ghost" href="/login.html">Уже есть аккаунт</a>
+        </div>
+      </div>
+
+      <div class="slider reveal" data-slider>
+        <div class="slider__track" data-slider-track>
+          <img src="/img/slide-1.svg" alt="Онлайн-курсы">
+          <img src="/img/slide-2.svg" alt="Дистанционное обучение">
+          <img src="/img/slide-3.svg" alt="Повышение квалификации">
+          <img src="/img/slide-4.svg" alt="Заявки пользователей">
+        </div>
+        <button class="slider__btn slider__btn--prev" data-slider-prev type="button">‹</button>
+        <button class="slider__btn slider__btn--next" data-slider-next type="button">›</button>
+        <div class="slider__dots" data-slider-dots></div>
+      </div>
+    </section>
+
+    <section class="section cards-grid">
+      <article class="info-card reveal">
+        <span class="info-card__icon">1</span>
+        <h2>Регистрация</h2>
+        <p>Пользователь вводит логин, пароль, ФИО, телефон и e-mail. Логин проверяется на уникальность.</p>
+      </article>
+      <article class="info-card reveal">
+        <span class="info-card__icon">2</span>
+        <h2>Заявка</h2>
+        <p>В заявке выбирается курс, дата начала обучения и подходящий способ оплаты.</p>
+      </article>
+      <article class="info-card reveal">
+        <span class="info-card__icon">3</span>
+        <h2>Администратор</h2>
+        <p>Администратор просматривает заявки, фильтрует список, сортирует данные и меняет статусы.</p>
+      </article>
+    </section>
+  </main>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

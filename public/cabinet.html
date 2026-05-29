@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="cabinet">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <nav class="nav nav--simple">
+      <a href="/apply.html">Оформить заявку</a>
+      <button class="link-button" data-logout type="button">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="page-layout page-layout--wide">
+    <section class="page-title reveal">
+      <p class="eyebrow">Личный кабинет</p>
+      <h1>История заявок</h1>
+      <p class="muted">Здесь отображаются ваши заявки. Отзыв можно оставить только после статуса «Обучение завершено».</p>
+    </section>
+
+    <section class="content-grid" data-user-applications></section>
+  </main>
+
+  <dialog class="modal" data-review-modal>
+    <form class="form" data-review-form method="dialog">
+      <h2>Оставить отзыв</h2>
+      <input type="hidden" name="applicationId">
+      <label>
+        <span>Оценка</span>
+        <select name="rating" required>
+          <option value="5">5 — отлично</option>
+          <option value="4">4 — хорошо</option>
+          <option value="3">3 — нормально</option>
+          <option value="2">2 — плохо</option>
+          <option value="1">1 — очень плохо</option>
+        </select>
+      </label>
+      <label>
+        <span>Текст отзыва</span>
+        <textarea name="text" placeholder="Опишите впечатления от обучения" required></textarea>
+      </label>
+      <div class="modal__actions">
+        <button class="button" type="submit">Сохранить</button>
+        <button class="button button--ghost" data-close-review type="button">Отмена</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

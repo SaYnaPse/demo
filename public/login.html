@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="login">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <nav class="nav nav--simple">
+      <a href="/register.html">Регистрация</a>
+      <a href="/index.html">Главная</a>
+    </nav>
+  </header>
+
+  <main class="auth-layout">
+    <section class="form-card reveal">
+      <p class="eyebrow">Авторизация</p>
+      <h1>Вход пользователя</h1>
+      <p class="muted">Введите логин и пароль, указанные при регистрации.</p>
+
+      <form data-login-form class="form">
+        <label>
+          <span>Логин</span>
+          <input name="login" placeholder="student26" required>
+        </label>
+
+        <label>
+          <span>Пароль</span>
+          <input name="password" type="password" placeholder="Ваш пароль" required>
+        </label>
+
+        <button class="button" type="submit">Войти</button>
+      </form>
+
+      <p class="muted center">Еще не зарегистрированы? <a href="/register.html">Регистрация</a></p>
+    </section>
+  </main>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

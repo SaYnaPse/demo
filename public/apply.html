@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заявки — Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="apply">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <nav class="nav nav--simple">
+      <a href="/cabinet.html">Личный кабинет</a>
+      <button class="link-button" data-logout type="button">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="page-layout">
+    <section class="form-card reveal">
+      <p class="eyebrow">Новая заявка</p>
+      <h1>Оформление заявки</h1>
+      <p class="muted">Выберите курс из списка, укажите дату начала обучения и способ оплаты.</p>
+
+      <form data-application-form class="form">
+        <label>
+          <span>Курс</span>
+          <select name="course" data-courses required></select>
+        </label>
+
+        <label>
+          <span>Дата начала обучения</span>
+          <input name="startDate" type="date" required>
+        </label>
+
+        <label>
+          <span>Способ оплаты</span>
+          <select name="paymentMethod" data-payment-methods required></select>
+        </label>
+
+        <button class="button" type="submit">Отправить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>

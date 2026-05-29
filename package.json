@@ -1,0 +1,32 @@
+{
+  "name": "course-portal-html-pg-no-orm",
+  "version": "1.0.0",
+  "description": "Demo exam project: static HTML/CSS frontend, Express API, PostgreSQL, no ORM",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "db:init": "node scripts/init-db.js",
+    "db:create": "node scripts/create-db.js"
+  },
+  "keywords": [
+    "demo-exam",
+    "postgresql",
+    "express",
+    "html",
+    "css",
+    "no-orm"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

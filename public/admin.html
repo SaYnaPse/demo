@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель администратора — Учусь.РФ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="admin">
+  <header class="header">
+    <a class="logo" href="/index.html">Учусь.РФ</a>
+    <nav class="nav nav--simple">
+      <button class="link-button" data-logout type="button">Выйти</button>
+    </nav>
+  </header>
+
+  <main class="page-layout page-layout--wide">
+    <section class="page-title reveal">
+      <p class="eyebrow">Администратор</p>
+      <h1>Управление заявками</h1>
+      <p class="muted">Используйте фильтры, сортировку, постраничную навигацию и изменение статуса заявки.</p>
+    </section>
+
+    <section class="admin-tools reveal">
+      <label>
+        <span>Фильтр по статусу</span>
+        <select data-admin-filter></select>
+      </label>
+      <label>
+        <span>Сортировка</span>
+        <select data-admin-sort>
+          <option value="created_desc">Сначала новые</option>
+          <option value="created_asc">Сначала старые</option>
+          <option value="date_asc">Дата обучения по возрастанию</option>
+          <option value="date_desc">Дата обучения по убыванию</option>
+          <option value="course_asc">Курс по алфавиту</option>
+          <option value="status_asc">Статус по алфавиту</option>
+        </select>
+      </label>
+      <button class="button" data-admin-refresh type="button">Обновить</button>
+    </section>
+
+    <section class="content-grid" data-admin-applications></section>
+
+    <section class="pagination reveal">
+      <button class="button button--ghost" data-page-prev type="button">Назад</button>
+      <span data-page-info>Страница 1</span>
+      <button class="button button--ghost" data-page-next type="button">Вперед</button>
+    </section>
+  </main>
+
+  <div class="toast" data-toast></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>
